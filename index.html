@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>K-design s.r.o. — Kuchyně, vestavěné skříně a interiéry na míru | Lipník nad Bečvou</title>
+  <meta name="description" content="Zakázková výroba kuchyní, vestavěných skříní a interiérů na míru. Kuchyňské studio Nerudova 82, Lipník nad Bečvou. Přerov, Zlín, Hranice, Olomouc i celá ČR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-1920.webp" media="(min-width: 900px)">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#hlavni-obsah">Přeskočit na obsah</a>
+
+  <!-- SOLID DARK ARCHITECTURAL HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="K-design s.r.o. — zpět na úvod">
+        <img src="assets/img/logo-kdesign.png" alt="K-design — Nábytek vašeho stylu" width="875" height="375">
+      </a>
+
+      <nav class="main-nav" aria-label="Hlavní navigace">
+        <a href="#sluzby">Služby</a>
+        <a href="#realizace">Realizace</a>
+        <a href="#o-studiu">O studiu</a>
+        <a href="#postup">Postup</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+420777172363">+420 777 172 363</a>
+        <a class="btn btn-lime" href="#kontakt">Nezávazná poptávka</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Otevřít menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobilní navigace">
+        <a href="#sluzby">Služby</a>
+        <a href="#realizace">Realizace</a>
+        <a href="#o-studiu">O studiu</a>
+        <a href="#postup">Postup</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="drawer-phone" href="tel:+420777172363">Hana Kovaříková: +420 777 172 363</a>
+        <a class="drawer-phone" href="tel:+420776762901">Karel Kovařík: +420 776 762 901</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="hlavni-obsah">
+    <!-- HERO: FULLSCREEN ARCHITECTURAL BLUEPRINT -> PHOTO SCROLL REVEAL -->
+    <section class="hero-track" id="uvod" aria-label="Úvodní prezentace K-design">
+      <div class="hero-sticky">
+        <div class="hero-stage" id="heroStage">
+          <!-- Base architectural dark ground + subtle ghost photo -->
+          <div class="hero-blueprint-bg" aria-hidden="true">
+            <picture>
+              <source media="(min-width: 900px)" srcset="assets/img/hero-1920.webp" type="image/webp">
+              <img class="hero-ghost" src="assets/img/hero-1280.webp" alt="" width="1920" height="1080" fetchpriority="high">
+            </picture>
+            <div class="bp-grid"></div>
+          </div>
+
+          <!-- Pixel-accurate SVG architectural blueprint aligned 1:1 with hero-1920.webp -->
+          <svg class="hero-svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="limeStroke" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#B8F448" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#E4FFB0" stop-opacity="0.8"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Structural room & ceiling LED cove -->
+            <g class="bp-struct">
+              <path d="M 492 0 L 508 282 L 1205 362"/>
+              <path d="M 1330 340 L 1898 214 L 1898 858 L 1330 726 Z"/>
+              <line x1="1330" y1="726" x2="1052" y2="728"/>
+            </g>
+
+            <!-- Ceiling soffit & recessed hood & 3 pendant lights -->
+            <g class="bp-primary">
+              <path d="M 715 275 L 802 145 L 1385 272 L 1280 318 Z"/>
+              <path d="M 715 255 L 802 115 L 1385 254 L 1385 272"/>
+              <path d="M 715 255 L 715 275"/>
+              <!-- Recessed ceiling hood -->
+              <path class="bp-accent" d="M 818 268 L 1005 305 L 1052 276 L 848 242 Z"/>
+              <line class="bp-thin" x1="836" y1="264" x2="1028" y2="296"/>
+              <!-- 3 pendant lights -->
+              <line x1="1178" y1="260" x2="1178" y2="445"/>
+              <rect x="1174" y="395" width="8" height="50" rx="1"/>
+              <line x1="1238" y1="272" x2="1238" y2="448"/>
+              <rect x="1234" y="400" width="8" height="48" rx="1"/>
+              <line x1="1292" y1="282" x2="1292" y2="450"/>
+              <rect x="1288" y="404" width="8" height="46" rx="1"/>
+            </g>
+
+            <!-- Dark tall appliance units & back kitchen wall -->
+            <g class="bp-primary">
+              <path d="M 378 280 L 590 308 L 590 748 L 378 770 Z"/>
+              <line class="bp-thin" x1="435" y1="288" x2="435" y2="764"/>
+              <line class="bp-thin" x1="512" y1="298" x2="512" y2="756"/>
+              <path class="bp-accent" d="M 380 498 L 422 500 L 422 618 L 380 618 Z"/>
+              <!-- Upper cabinets -->
+              <path d="M 590 316 L 1038 366 L 1038 498 L 590 496 Z"/>
+              <line class="bp-thin" x1="702" y1="328" x2="702" y2="497"/>
+              <line class="bp-thin" x1="800" y1="340" x2="800" y2="497"/>
+              <line class="bp-thin" x1="888" y1="350" x2="888" y2="498"/>
+              <line class="bp-thin" x1="968" y1="358" x2="968" y2="498"/>
+              <!-- Horizontal window & faucet -->
+              <path class="bp-thin" d="M 676 502 L 1018 506 L 1018 584 L 676 588 Z"/>
+              <path class="bp-accent" d="M 832 582 L 832 528 C 832 512 858 512 858 528 L 858 548"/>
+              <!-- Lower back cabinetry -->
+              <path d="M 590 598 L 1052 590 L 1052 728 L 590 746 Z"/>
+              <line class="bp-thin" x1="590" y1="670" x2="735" y2="664"/>
+            </g>
+
+            <!-- Central white glossy island with built-in wine cooler & oak breakfast bar -->
+            <g class="bp-hero-focus">
+              <!-- Top plane -->
+              <path d="M 735 612 L 1110 596 L 1338 618 L 818 648 Z"/>
+              <!-- Left side -->
+              <path d="M 735 612 L 818 648 L 818 892 L 735 805 Z"/>
+              <!-- Front face -->
+              <path d="M 818 648 L 1338 618 L 1338 784 L 818 892 Z"/>
+              <!-- Plinth -->
+              <path class="bp-thin" d="M 818 892 L 1318 786 L 1318 806 L 818 914 Z"/>
+              <!-- Built-in wine cooler (vinoteka) -->
+              <path class="bp-accent" d="M 870 658 L 952 652 L 952 862 L 870 882 Z"/>
+              <path class="bp-thin" d="M 880 668 L 942 664 L 942 848 L 880 866 Z"/>
+              <line class="bp-thin" x1="884" y1="704" x2="938" y2="698"/>
+              <line class="bp-thin" x1="884" y1="738" x2="938" y2="730"/>
+              <line class="bp-thin" x1="884" y1="772" x2="938" y2="762"/>
+              <line class="bp-thin" x1="884" y1="806" x2="938" y2="795"/>
+              <line class="bp-thin" x1="884" y1="836" x2="938" y2="824"/>
+              <!-- Front cabinet seams -->
+              <line class="bp-thin" x1="1002" y1="638" x2="1002" y2="852"/>
+              <line class="bp-thin" x1="1066" y1="634" x2="1066" y2="838"/>
+              <line class="bp-thin" x1="1162" y1="628" x2="1162" y2="818"/>
+              <!-- Oak breakfast bar & open niche -->
+              <path class="bp-accent" d="M 1080 596 L 1368 594 L 1368 618 L 1126 632 L 1080 622 Z"/>
+              <path class="bp-accent" d="M 1168 666 L 1338 652 L 1338 718 L 1168 740 Z"/>
+              <line class="bp-thin" x1="1168" y1="726" x2="1338" y2="704"/>
+            </g>
+
+            <!-- Oak feature wall: flush hidden door + minimalist clock -->
+            <g class="bp-primary">
+              <path class="bp-accent" d="M 1446 350 L 1580 326 L 1580 784 L 1446 752 Z"/>
+              <line class="bp-accent" x1="1540" y1="574" x2="1570" y2="574"/>
+              <!-- Clock geometry -->
+              <circle class="bp-accent" cx="1718" cy="438" r="78"/>
+              <circle class="bp-thin" cx="1718" cy="438" r="56" stroke-dasharray="4 6"/>
+              <circle class="bp-accent" cx="1718" cy="438" r="11"/>
+              <line class="bp-accent" x1="1718" y1="438" x2="1672" y2="412"/>
+              <line class="bp-accent" x1="1718" y1="438" x2="1768" y2="396"/>
+              <line class="bp-thin" x1="1718" y1="360" x2="1718" y2="380"/>
+              <line class="bp-thin" x1="1718" y1="496" x2="1718" y2="516"/>
+              <line class="bp-thin" x1="1640" y1="438" x2="1660" y2="438"/>
+              <line class="bp-thin" x1="1776" y1="438" x2="1796" y2="438"/>
+            </g>
+
+            <!-- Architectural dimension lines -->
+            <g class="bp-dims">
+              <line x1="818" y1="944" x2="1338" y2="834"/>
+              <line x1="818" y1="932" x2="818" y2="956"/>
+              <line x1="1338" y1="822" x2="1338" y2="846"/>
+              <line x1="1446" y1="306" x2="1580" y2="282"/>
+              <line x1="1446" y1="296" x2="1446" y2="316"/>
+              <line x1="1580" y1="272" x2="1580" y2="292"/>
+            </g>
+          </svg>
+
+          <!-- Real sharp kitchen photo revealed smoothly on scroll -->
+          <div class="hero-photo-reveal" id="heroReveal">
+            <picture>
+              <source media="(min-width: 900px)" srcset="assets/img/hero-1920.webp" type="image/webp">
+              <img src="assets/img/hero-1280.webp" alt="Bílá lakovaná kuchyň s ostrůvkem, vestavěnou vinotékou a dubovou obkladovou stěnou od K-design" width="1920" height="1080">
+            </picture>
+          </div>
+
+          <!-- Architectural lime scanline at the wipe edge -->
+          <div class="hero-scanline" id="heroScanline" aria-hidden="true"></div>
+
+          <!-- Technical blueprint callout tags (hidden cleanly below 1060px) -->
+          <div class="bp-tags" aria-hidden="true">
+            <div class="bp-tag" style="left: 52%; top: 15%;">
+              <span class="bp-dot"></span><span>01 · STROPNÍ DIGESTOŘ</span>
+            </div>
+            <div class="bp-tag" style="left: 50%; top: 69%;">
+              <span class="bp-dot"></span><span>02 · OSTRŮVEK &amp; VINOTÉKA</span>
+            </div>
+            <div class="bp-tag" style="left: 77%; top: 24%;">
+              <span class="bp-dot"></span><span>03 · DUBOVÁ STĚNA &amp; SKRYTÉ DVEŘE</span>
+            </div>
+          </div>
+
+          <!-- Dark editorial scrim for crisp text legibility -->
+          <div class="hero-scrim" aria-hidden="true"></div>
+
+          <!-- Hero content -->
+          <div class="container hero-content">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Lipník nad Bečvou · Přerov · Zlín · Olomouc · celá ČR
+              </p>
+              <h1>Kuchyně a interiéry, kde rozhoduje detail.</h1>
+              <p class="hero-lead">
+                Zakázková výroba kuchyní, vestavěných skříní a nábytku na míru. Od návrhu v našem kuchyňském studiu po precizní montáž.
+              </p>
+              <div class="hero-ctas">
+                <a class="btn btn-lime btn-lg" href="#kontakt">Domluvit schůzku ve studiu</a>
+                <a class="btn btn-ghost-light btn-lg" href="#realizace">Prohlédnout realizace</a>
+              </div>
+            </div>
+
+            <div class="hero-hud" aria-live="polite">
+              <div class="hud-track">
+                <span class="hud-label" id="hudPhase">01 / TECHNICKÝ VÝKRES</span>
+                <span class="hud-pct" id="hudPct">0 %</span>
+              </div>
+              <div class="hud-bar"><span id="hudFill"></span></div>
+              <p class="hud-hint">Posuňte dolů pro odhalení hotové realizace</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES & PARTNER STRIP -->
+    <section class="section section-light" id="sluzby">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Zakázková výroba</p>
+            <h2>Nábytek na míru pro celý interiér</h2>
+          </div>
+          <p class="section-intro">
+            Každý kus vyrábíme individuálně s důrazem na přesnost, funkčnost a čisté napojení na architekturu prostoru.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-featured">
+            <span class="service-num">01</span>
+            <h3>Kuchyně na míru</h3>
+            <p>Krásná a hlavně funkční kuchyň, ve které bude vaření radost. Lakovaná dvířka, dubová dýha, kamenné a Corianové pracovní desky, vestavěné spotřebiče i ostrůvky na míru.</p>
+            <a class="text-link" href="#realizace" data-filter-jump="kuchyne">Ukázky kuchyní →</a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Vestavěné skříně</h3>
+            <p>Úložné prostory, které využijí každý centimetr od podlahy ke stropu — do vstupních chodeb, šaten i ložnic včetně výsuvných botníků a chytrého vnitřního členění.</p>
+            <a class="text-link" href="#realizace" data-filter-jump="skrine">Ukázky skříní →</a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Interiéry na klíč</h3>
+            <p>Sladěný nábytek napříč celým domem či bytem — od kuchyně a jídelny přes obklady stěn, knihovny a obývací pokoje až po ložnice a dětské pokoje.</p>
+            <a class="text-link" href="#realizace" data-filter-jump="interiery">Ukázky interiérů →</a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <h3>Kancelářský a komerční nábytek</h3>
+            <p>Reprezentativní i praktické vybavení kanceláří a komerčních prostor navržené pro každodenní provoz ze špičkových materiálů.</p>
+            <a class="text-link" href="#kontakt">Poptat realizaci →</a>
+          </article>
+        </div>
+
+        <div class="partners-bar" aria-label="Spolupracujeme se značkami">
+          <span class="partners-label">Spolupracujeme</span>
+          <ul class="partners-list">
+            <li><a href="http://www.bora.com/" target="_blank" rel="noopener noreferrer">BORA</a></li>
+            <li><a href="http://www.kolimax.cz/" target="_blank" rel="noopener noreferrer">KOLIMAX</a></li>
+            <li><a href="http://www.drevocal.cz/" target="_blank" rel="noopener noreferrer">DŘEVOCAL</a></li>
+            <li><a href="http://www.dormisan.cz/" target="_blank" rel="noopener noreferrer">DORMISAN</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURATED GALLERY (12 REAL PHOTOS + FILTER + KEYBOARD LIGHTBOX) -->
+    <section class="section section-dark" id="realizace">
+      <div class="container">
+        <div class="section-head section-head-dark">
+          <div>
+            <p class="kicker kicker-lime">Vybrané realizace</p>
+            <h2>Ukázky naší skutečné práce</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filtrovat realizace podle kategorie">
+            <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">Vše <span>12</span></button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="kuchyne">Kuchyně <span>4</span></button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="interiery">Interiéry <span>4</span></button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="skrine">Skříně <span>2</span></button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="loznice">Ložnice <span>2</span></button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item" type="button" data-cat="kuchyne" data-full="assets/img/gal-kuch-krb.webp" data-title="Černá kuchyň s ostrůvkem a krbovou stěnou" data-cat-label="Kuchyně">
+            <img src="assets/img/gal-kuch-krb-sm.webp" alt="Černá kuchyň s ostrůvkem a krbovou stěnou" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Kuchyně</span>
+              <span class="gallery-title">Černá kuchyň s ostrůvkem a krbovou stěnou</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="kuchyne" data-full="assets/img/gal-kuch-dub.webp" data-title="Bílá kuchyň s ostrůvkem a dubovou stěnou" data-cat-label="Kuchyně">
+            <img src="assets/img/gal-kuch-dub-sm.webp" alt="Bílá kuchyň s ostrůvkem a dubovou stěnou" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Kuchyně</span>
+              <span class="gallery-title">Bílá kuchyň s ostrůvkem a dubovou stěnou</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="kuchyne" data-full="assets/img/gal-kuch-vinoteka.webp" data-title="Kuchyň s dubovou dýhou, vinotékou a kamennou deskou" data-cat-label="Kuchyně">
+            <img src="assets/img/gal-kuch-vinoteka-sm.webp" alt="Kuchyň s dubovou dýhou, vinotékou a kamennou deskou" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Kuchyně</span>
+              <span class="gallery-title">Kuchyň s dubovou dýhou, vinotékou a kamennou deskou</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="kuchyne" data-full="assets/img/gal-kuch-bar.webp" data-title="Bílá lakovaná kuchyň s dubovým barovým pultem" data-cat-label="Kuchyně">
+            <img src="assets/img/gal-kuch-bar-sm.webp" alt="Bílá lakovaná kuchyň s dubovým barovým pultem" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Kuchyně</span>
+              <span class="gallery-title">Bílá lakovaná kuchyň s dubovým barovým pultem</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="interiery" data-full="assets/img/gal-int-jidelna.webp" data-title="Jídelní prostor a dubový obklad na míru" data-cat-label="Interiéry">
+            <img src="assets/img/gal-int-jidelna-sm.webp" alt="Jídelní prostor a dubový obklad na míru" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Interiéry</span>
+              <span class="gallery-title">Jídelní prostor a dubový obklad na míru</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="interiery" data-full="assets/img/gal-int-schody.webp" data-title="Obývací pokoj s obkladem stěny za schodištěm" data-cat-label="Interiéry">
+            <img src="assets/img/gal-int-schody-sm.webp" alt="Obývací pokoj s obkladem stěny za schodištěm" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Interiéry</span>
+              <span class="gallery-title">Obývací pokoj s obkladem stěny za schodištěm</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="interiery" data-full="assets/img/gal-int-knihovna.webp" data-title="Obývací pokoj s podsvícenou knihovnou" data-cat-label="Interiéry">
+            <img src="assets/img/gal-int-knihovna-sm.webp" alt="Obývací pokoj s podsvícenou knihovnou" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Interiéry</span>
+              <span class="gallery-title">Obývací pokoj s podsvícenou knihovnou</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="interiery" data-full="assets/img/gal-int-stolek.webp" data-title="Zakázkový dubový konferenční stolek" data-cat-label="Interiéry">
+            <img src="assets/img/gal-int-stolek-sm.webp" alt="Zakázkový dubový konferenční stolek" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Interiéry</span>
+              <span class="gallery-title">Zakázkový dubový konferenční stolek</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="skrine" data-full="assets/img/gal-skrin-chodba.webp" data-title="Vestavěné skříně ve vstupní chodbě s lavicí" data-cat-label="Skříně">
+            <img src="assets/img/gal-skrin-chodba-sm.webp" alt="Vestavěné skříně ve vstupní chodbě s lavicí" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Skříně</span>
+              <span class="gallery-title">Vestavěné skříně ve vstupní chodbě s lavicí</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="skrine" data-full="assets/img/gal-skrin-hala.webp" data-title="Vstupní hala s vestavěným nábytkem na míru" data-cat-label="Skříně">
+            <img src="assets/img/gal-skrin-hala-sm.webp" alt="Vstupní hala s vestavěným nábytkem na míru" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Skříně</span>
+              <span class="gallery-title">Vstupní hala s vestavěným nábytkem na míru</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="loznice" data-full="assets/img/gal-lozn-skrin.webp" data-title="Dubová vestavěná skříň v ložnici" data-cat-label="Ložnice">
+            <img src="assets/img/gal-lozn-skrin-sm.webp" alt="Dubová vestavěná skříň v ložnici" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Ložnice</span>
+              <span class="gallery-title">Dubová vestavěná skříň v ložnici</span>
+            </span>
+          </button>
+
+          <button class="gallery-item" type="button" data-cat="loznice" data-full="assets/img/gal-lozn-postel.webp" data-title="Ložnicová sestava a postel v dubovém dekoru" data-cat-label="Ložnice">
+            <img src="assets/img/gal-lozn-postel-sm.webp" alt="Ložnicová sestava a postel v dubovém dekoru" width="680" height="454" loading="lazy">
+            <span class="gallery-cap">
+              <span class="gallery-tag">Ložnice</span>
+              <span class="gallery-title">Ložnicová sestava a postel v dubovém dekoru</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / STUDIO STRENGTHS -->
+    <section class="section section-white" id="o-studiu">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="kicker">K-design · Lipník nad Bečvou</p>
+          <h2>Ryze česká výroba, ruční preciznost a materiály bez kompromisů.</h2>
+          <p>
+            Věříme, že kuchyně i vestavěné skříně mají vyjadřovat charakter svého majitele. Proto je každý kus našeho nábytku individuální prací, kde k bezchybnému celku vede maximální péče o detail.
+          </p>
+          <p>
+            Nejčastěji realizujeme interiéry v lokalitách <strong>Přerov, Zlín, Hranice a Olomouc</strong>, zakázky ale dodáváme klientům po celé České republice.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <span class="pillar-mark" aria-hidden="true"></span>
+            <h3>Moderní technologie &amp; ruční práce</h3>
+            <p>Kombinujeme přesné moderní výrobní postupy včetně CNC zpracování s pečlivou ruční prací našich truhlářů.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-mark" aria-hidden="true"></span>
+            <h3>Světoví dodavatelé komponentů</h3>
+            <p>Spolupracujeme výhradně s prověřenými zahraničními i českými výrobci materiálů, kování a spotřebičů.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-mark" aria-hidden="true"></span>
+            <h3>Vlastní kuchyňské studio</h3>
+            <p>Na Nerudově 82 v Lipníku nad Bečvou si materiály osobně osaháte a společně doladíme každý detail.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-mark" aria-hidden="true"></span>
+            <h3>Od jednoho kusu po celý interiér</h3>
+            <p>Sjednotíme dekory kuchyně, jídelny, obývacího pokoje, šatny i ložnice do jednoho harmonického celku.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section-light" id="postup">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Jak pracujeme</p>
+            <h2>Od první představy po hotový domov</h2>
+          </div>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-num">01</span>
+            <h3>Konzultace ve studiu</h3>
+            <p>Probereme vaše představy, prostor i styl. Ve studiu na Nerudově 82 vybereme materiály, povrchy a spotřebiče.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">02</span>
+            <h3>Zaměření a návrh</h3>
+            <p>Přesně zaměříme interiér a připravíme detailní řešení dispozice tak, aby nábytek seděl na milimetr.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">03</span>
+            <h3>Zakázková výroba</h3>
+            <p>Každý díl vyrábíme na míru s důrazem na přesnost spojů, kvalitu hran a dlouhou životnost.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">04</span>
+            <h3>Montáž a předání</h3>
+            <p>Hotový nábytek přivezeme, odborně smontujeme a předáme prostor připravený k okamžitému používání.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SYMMETRICAL CONTACT + REAL MAP SECTION -->
+    <section class="section section-white" id="kontakt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Kontakt &amp; Kuchyňské studio</p>
+            <h2>Navštivte nás v Lipníku nad Bečvou</h2>
+          </div>
+          <p class="section-intro">
+            Zavolejte nám, napište e-mail nebo se zastavte přímo v našem kuchyňském studiu na Nerudově 82.
+          </p>
+        </div>
+
+        <div class="contact-layout" id="contactLayout">
+          <!-- LEFT COLUMN: DEMO FORM + OPENING HOURS -->
+          <div class="contact-card" id="contactFormCard">
+            <h3>Nezávazná poptávka</h3>
+            <p class="contact-sub">Popište stručně svůj záměr — ozveme se vám s návrhem termínu schůzky.</p>
+
+            <form class="inquiry-form" id="inquiryForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="f-name">Jméno a příjmení *</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Např. Jan Novotný">
+                </div>
+                <div class="field">
+                  <label for="f-contact">Telefon nebo e-mail *</label>
+                  <input id="f-contact" name="contact" type="text" required placeholder="+420 ... nebo e-mail">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-type">Co plánujete realizovat?</label>
+                <select id="f-type" name="type">
+                  <option value="Kuchyně na míru">Kuchyně na míru</option>
+                  <option value="Vestavěná skříň">Vestavěná skříň</option>
+                  <option value="Interiér na klíč">Interiér na klíč</option>
+                  <option value="Obývací pokoj / ložnice">Obývací pokoj nebo ložnice</option>
+                  <option value="Komerční / kancelářský nábytek">Komerční či kancelářský nábytek</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="f-msg">Stručný popis a lokalita *</label>
+                <textarea id="f-msg" name="message" rows="4" required placeholder="Rozměry, představa stylu, město (např. Přerov, Zlín, Olomouc)..."></textarea>
+              </div>
+
+              <button class="btn btn-dark btn-full" type="submit">Odeslat poptávku</button>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+
+            <div class="hours-box" aria-label="Otevírací doba kuchyňského studia">
+              <h4>Otevírací doba studia · Nerudova 82</h4>
+              <dl class="hours-grid">
+                <div><dt>Po, Čt</dt><dd>8:30–12:00 · 13:00–17:00</dd></div>
+                <div><dt>Út, St</dt><dd>8:30–12:00 · 13:00–15:30</dd></div>
+                <div><dt>Pá</dt><dd>8:30–12:00</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: DIRECT CONTACTS + REAL STYLED OSM MAP (MATCHED HEIGHT) -->
+          <div class="contact-side" id="contactSideCol">
+            <div class="contact-info-card">
+              <div class="contact-people">
+                <div class="person">
+                  <span class="person-name">Hana Kovaříková</span>
+                  <a href="tel:+420777172363">+420 777 172 363</a>
+                  <a href="mailto:hana.kovarikova@k-design.cz">hana.kovarikova@k-design.cz</a>
+                </div>
+                <div class="person">
+                  <span class="person-name">Karel Kovařík</span>
+                  <a href="tel:+420776762901">+420 776 762 901</a>
+                  <a href="mailto:karel.kovarik@k-design.cz">karel.kovarik@k-design.cz</a>
+                </div>
+              </div>
+
+              <div class="contact-meta">
+                <div>
+                  <span class="meta-label">Kuchyňské studio</span>
+                  <p>Nerudova 82, 751 31 Lipník nad Bečvou</p>
+                </div>
+                <div>
+                  <span class="meta-label">Fakturační údaje</span>
+                  <p>K-design s.r.o. · Na Kopečku 1041, 751 31 Lipník nad Bečvou · IČ 28577329 · DIČ CZ28577329</p>
+                </div>
+              </div>
+
+              <div class="contact-social">
+                <a class="social-link" href="https://www.facebook.com/profile.php?id=100086752815617&amp;sk=photos" target="_blank" rel="noopener noreferrer" aria-label="K-design na Facebooku">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg>
+                  <span>Facebook · Fotogalerie realizací</span>
+                </a>
+                <a class="map-ext-link" href="https://goo.gl/maps/9gJFaGSwcAQCCuFv6" target="_blank" rel="noopener noreferrer">Otevřít v Google Mapách →</a>
+              </div>
+            </div>
+
+            <a class="map-box" href="https://goo.gl/maps/9gJFaGSwcAQCCuFv6" target="_blank" rel="noopener noreferrer" aria-label="Mapa kuchyňského studia K-design, Nerudova 82, Lipník nad Bečvou — otevřít v Google Mapách">
+              <picture>
+                <source media="(min-width: 700px)" srcset="assets/img/mapa-lipnik.webp" type="image/webp">
+                <img src="assets/img/mapa-lipnik-640.webp" alt="Poloha kuchyňského studia K-design na ulici Nerudova 82 v Lipníku nad Bečvou" width="960" height="700" loading="lazy">
+              </picture>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo-kdesign.png" alt="K-design" width="875" height="375" loading="lazy">
+        <p>Zakázková výroba kuchyní, vestavěných skříní a interiérů na míru. Nerudova 82, Lipník nad Bečvou.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#sluzby">Služby</a>
+        <a href="#realizace">Realizace</a>
+        <a href="#o-studiu">O studiu</a>
+        <a href="#postup">Postup</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <div class="footer-right">
+        <a class="footer-fb" href="https://www.facebook.com/profile.php?id=100086752815617&amp;sk=photos" target="_blank" rel="noopener noreferrer" aria-label="Facebook K-design">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg>
+        </a>
+        <span>© K-design s.r.o. · IČ 28577329</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- KEYBOARD-ACCESSIBLE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Detail realizace">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Zavřít náhled">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Předchozí fotografie">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Další fotografie">›</button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
